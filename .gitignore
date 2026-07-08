@@ -1,0 +1,41 @@
+# Version control ignores
+
+# Python environment & cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+ENV/
+env/
+
+# Node/React build & dependencies
+node_modules/
+dist/
+dist-ssr/
+*.local
+.vite/
+
+# SQLite databases & temp files
+*.db
+*.db-journal
+*.db-shm
+*.db-wal
+
+# Temporary local testing scripts
+test_api.py
+test_chrome.py
+test_scenarios.py
+
+# Environment variables
+.env
+.env.production
+.env.development
+!/frontend/.env.example
+
+# IDEs & System files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
